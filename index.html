@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Porfa Coffee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">
+      <img src="Foto1.png" alt="Porfa Coffee">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Home</a></li>
+      <li><a href="#carta">Menu</a></li>
+      <li><a href="#horarios">Hours</a></li>
+      <li><a href="#nosotros">Our Story</a></li>
+      <li><a href="#redes">Social</a></li>
+      <li><a href="#ubicacion">Location</a></li>
+    </ul>
+  </nav>
+
+ 
+  <section id="inicio">
+    <div class="hero-circle c1"></div>
+    <div class="hero-circle c2"></div>
+    <div class="hero-circle c3"></div>
+    <div class="hero-inner">
+      <p class="hero-pre">Welcome to</p>
+
+      
+      <div class="hero-logo-wrap">
+        <img src="Foto1.png" alt="PORFA">
+      </div>
+
+      <p class="hero-subtitle">Coffee</p>
+      <div class="hero-divider"></div>
+      <p class="hero-desc">A place where every cup tells a story and every visit becomes a moment worth remembering.</p>
+      <a href="#carta" class="hero-cta">View the Menu</a>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  
+  <section id="carta">
+    <div class="carta-header reveal">
+      <p class="section-label">What we craft</p>
+      <h2 class="section-title">Our <em>Menu</em></h2>
+      <p class="section-body">Carefully selected ingredients, prepared with intention — recipes you'll fall in love with from the very first sip.</p>
+    </div>
+
+    <div class="menu-tabs reveal">
+      <button class="tab-btn active" onclick="switchTab('cafe', event)">Coffee</button>
+      <button class="tab-btn" onclick="switchTab('bebidas', event)">Drinks</button>
+      <button class="tab-btn" onclick="switchTab('comida', event)">Food</button>
+    </div>
+
+    <div id="tab-cafe" class="menu-panel active reveal">
+      <div class="menu-card"><div class="menu-card-info"><h3>Espresso</h3><p>Single origin, medium roast, notes of dark chocolate and red berries.</p></div><span class="menu-price">$4.50</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Americano</h3><p>Origin espresso with hot water. Smooth and perfectly balanced.</p></div><span class="menu-price">$5.00</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Cappuccino</h3><p>Espresso, steamed milk and creamy foam in perfect harmony.</p></div><span class="menu-price">$6.00</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Latte</h3><p>Smooth espresso with silky milk. A classic you'll never tire of.</p></div><span class="menu-price">$6.50</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Cortado</h3><p>Equal parts espresso and warm milk. Perfect intensity.</p></div><span class="menu-price">$5.50</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Cold Brew</h3><p>12-hour cold extraction. Smooth, naturally sweet and refreshing.</p></div><span class="menu-price">$7.00</span></div>
+    </div>
+
+    <div id="tab-bebidas" class="menu-panel">
+      <div class="menu-card"><div class="menu-card-info"><h3>Herbal Tea</h3><p>Fresh aromatic herbs with local honey.</p></div><span class="menu-price">$5.00</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Coconut Lemonade</h3><p>Fresh-squeezed lemon, coconut milk and sparkling water.</p></div><span class="menu-price">$6.50</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Matcha Latte</h3><p>Japanese ceremonial matcha with oat milk.</p></div><span class="menu-price">$7.50</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Hot Chocolate</h3><p>Artisanal cocoa, whole milk and a pinch of cinnamon.</p></div><span class="menu-price">$6.00</span></div>
+    </div>
+
+    <div id="tab-comida" class="menu-panel">
+      <div class="menu-card"><div class="menu-card-info"><h3>Avocado Toast</h3><p>Artisan bread, fresh avocado, poached egg and sesame seeds.</p></div><span class="menu-price">$9.50</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Butter Croissant</h3><p>Flaky and crisp. Baked fresh every morning.</p></div><span class="menu-price">$5.50</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Granola Bowl</h3><p>House-made granola, Greek yogurt, seasonal fruit and honey.</p></div><span class="menu-price">$8.50</span></div>
+      <div class="menu-card"><div class="menu-card-info"><h3>Cheesecake of the Day</h3><p>Daily rotating flavors. Ask your server what's on today!</p></div><span class="menu-price">$7.00</span></div>
+    </div>
+  </section>
+
+  
+  <section id="horarios">
+    <div class="reveal">
+      <p class="section-label">Find us here</p>
+      <h2 class="section-title">Our<br><em style="color:var(--cream)">Hours</em></h2>
+      <p class="section-body">There's always a cup waiting for you. Come whenever you like — there'll always be a seat for you.</p>
+      <p class="hours-note">Hours may vary on public holidays</p>
+    </div>
+    <div class="hours-list reveal">
+      <div class="hours-row"><span class="hours-day">Monday – Friday</span><span class="hours-time">7:00 AM – 8:00 PM</span><span class="hours-badge open">Open</span></div>
+      <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">8:00 AM – 9:00 PM</span><span class="hours-badge open">Open</span></div>
+      <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time">9:00 AM – 7:00 PM</span><span class="hours-badge open">Open</span></div>
+      <div class="hours-row"><span class="hours-day">Public Holidays</span><span class="hours-time">10:00 AM – 5:00 PM</span><span class="hours-badge close">Check first</span></div>
+    </div>
+  </section>
+
+  
+  <section id="nosotros">
+    <div class="about-visual reveal">
+    
+      <div class="about-image-placeholder">
+        
+        <img src="Foto2.jpeg" alt="Local Porfa Coffee" style="width: 65%; margin-top: 20px; border-radius: 25px;">
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="section-label">Who we are</p>
+      <h2 class="section-title">A coffee shop<br>made with <em>love</em></h2>
+      <p class="section-body">Porfa Coffee was born from a dream — to create a space where coffee takes center stage but warmth is what brings you back. We work with single-origin beans, roasted with care and brewed by passionate baristas.</p>
+      <div class="about-values">
+        <div class="value-item"><h4>Origin</h4><p>Beans sourced directly from local producers.</p></div>
+        <div class="value-item"><h4>Quality</h4><p>Every cup goes through a rigorous preparation process.</p></div>
+        <div class="value-item"><h4>Community</h4><p>We're a gathering point for the neighborhood.</p></div>
+        <div class="value-item"><h4>Sustainable</h4><p>Compostable packaging and conscious waste practices.</p></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="redes">
+    <p class="section-label reveal">Follow us</p>
+    <h2 class="section-title reveal">We're <em>everywhere</em></h2>
+    <p class="section-body reveal">Share your Porfa moment with us. Tag us and become part of our community.</p>
+    <div class="social-grid reveal">
+      <a href="#" class="social-card"><span class="social-icon">📸</span><span class="social-handle">@porfacoffee</span><span class="social-desc">Instagram</span></a>
+      <a href="#" class="social-card"><span class="social-icon">🎵</span><span class="social-handle">@porfacoffee</span><span class="social-desc">TikTok</span></a>
+      <a href="#" class="social-card"><span class="social-icon">💬</span><span class="social-handle">Porfa Coffee</span><span class="social-desc">Facebook</span></a>
+    </div>
+  </section>
+
+  
+  <section id="ubicacion">
+    <div class="ubicacion-inner">
+      <div class="reveal">
+        <p class="section-label">Where we are</p>
+        <h2 class="section-title">Find us<br><em>here</em></h2>
+        <div class="map-info-block">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-text"><h4>Address</h4><p>2302 E Oakland Park Blvd, Fort Lauderdale, FL 33306</p></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-text"><h4>Phone</h4><p>+57 300 000 0000</p></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-text"><h4>Email</h4><p>hello@porfacoffee.co</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrapper reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.9156077708235!2d-80.11865012588092!3d26.16687779174668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d90105f07efd31%3A0xeb7f68c9d434e9e8!2sPorfa%20Coffee!5e0!3m2!1ses!2sar!4v1771374887629!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer>
+    <p>© 2025 <strong>Porfa Coffee</strong> — Made with love and a lot of coffee ☕</p>
+  </footer>
+
+  <script>
+    function switchTab(name, event) {
+      document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + name).classList.add('active');
+      event.target.classList.add('active');
+    }
+
+    const reveals = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+    reveals.forEach(r => io.observe(r));
+
+    window.addEventListener('load', () => {
+      reveals.forEach(r => {
+        const rect = r.getBoundingClientRect();
+        if (rect.top < window.innerHeight) r.classList.add('visible');
+      });
+    });
+  </script>
+</body>
+</html>
